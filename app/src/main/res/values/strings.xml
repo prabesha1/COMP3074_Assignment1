@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Assignment 1</string>
+    <string name="about_title">About</string>
+    <string name="about_text">Prabesh Shrestha – 101538718</string>
+
+    <!-- MainActivity / activity_main.xml strings -->
+    <string name="pay_calculator">Pay Calculator</string>
+    <string name="hint_hours">Hours worked (e.g., 45)</string>
+    <string name="hint_rate">Hourly rate (e.g., 20.5)</string>
+    <string name="hint_tax">Tax rate (e.g., 0.2 or 20%)</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_clear">Clear</string>
+    <string name="results_label">Results</string>
+
+    <string name="pay_placeholder">Pay: —</string>
+    <string name="overtime_placeholder">Overtime Pay: —</string>
+    <string name="total_placeholder">Total Pay: —</string>
+    <string name="tax_placeholder">Tax: —</string>
+
+    <string name="please_enter_hours_rate">Please enter hours and rate</string>
+
+    <!-- Errors and formatted labels used by Java MainActivity -->
+    <string name="error_invalid_numbers">Enter valid numbers for hours and rate</string>
+    <string name="error_invalid_tax">Enter a valid tax (e.g., 0.2 or 20%)</string>
+    <string name="error_negative_values">Values cannot be negative</string>
+
+    <string name="pay_label">Pay: %1$s</string>
+    <string name="overtime_label">Overtime Pay: %1$s</string>
+    <string name="total_label">Total Pay: %1$s</string>
+    <string name="tax_label">Tax: %1$s</string>
+</resources>
